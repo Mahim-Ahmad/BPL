@@ -1,0 +1,183 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.2,
+    "batingStyle": "Right-hand bat",
+    "bolingStyle": "Right-arm medium",
+    "price": 1500000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 9.0,
+    "batingStyle": "Right-hand bat",
+    "bolingStyle": "Right-arm off break",
+    "price": 1400000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 9.1,
+    "batingStyle": "Right-hand bat",
+    "bolingStyle": "Right-arm off break",
+    "price": 1450000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 8.9,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Right-arm fast-medium",
+    "price": 1600000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 8.8,
+    "batingStyle": "Right-hand bat",
+    "bolingStyle": "Right-arm fast",
+    "price": 1300000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "batingStyle": "Left-hand bat",
+    "bolingStyle": "Left-arm orthodox",
+    "price": 1200000,
+    "playerImage": "https://i.ibb.co.com/4RX0BwLG/5816714-3840x2160-desktop-hd-cool-anime-wallpaper-photo.jpg"
+  }
+  
+]
